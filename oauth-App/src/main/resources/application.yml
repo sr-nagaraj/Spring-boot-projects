@@ -1,0 +1,10 @@
+
+spring:
+  security:
+    oauth2:
+      client:
+        registration:
+          github:
+            clientId: Ov23lio6XQLInvA6o9Ai
+            clientSecret: 856117210d8fb468951f96131e2dbf1a4bc3b999
+
